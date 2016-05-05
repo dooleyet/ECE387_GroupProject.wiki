@@ -7,8 +7,9 @@ For our final design project we propose the idea of creating an embedded system 
 
 The inspiration behind this idea came because all of our group members agreed that there should be a better system in place to help people start their day. Coming from someone who likes to hit the snooze button a few times before I actually get up, I would definitely benefit from having a “Smart Morning Buddy.” Early this year, a smart wake-up floor mat called “Ruggie” was introduced to the consumer market. Based on our initial research, we believe that there is actual demand in the market due to Ruggie's initial success which has already 370,000 total funds raised.  “Ruggie” operates on a similar concept which requires a user to physically get out of bed to stand on a mat in order disable the alarm. Currently the only way to buy “Ruggie” is to order one online, which will cost $79.99. Our design project will be unique to the market and better than Ruggie for the following reasons: 
 * First, we believe that we can offer a similar product in terms of functionality, but at a lower cos.
-* Second, our system will have the added functionality of making a cup of coffee and displaying to a user at what time it will become drinkable. 
-he Smart Morning Buddy will be a successful product because of the current demonstrated demand in the market and the unique added features of our system. 
+* Second, our system will have the added functionality of making a cup of coffee and displaying to a user at what time it will become drinkable.*
+The Smart Morning Buddy will be a successful product because of the current demonstrated demand in the market and the unique added features of our system. 
 
 ###Links for further information about Ruggie 
-https://www.indiegogo.com/projects/ruggie-the-world-s-best-alarm-clock--6#/
+
+[I'm an inline-style link with title](https://www.indiegogo.com/projects/ruggie-the-world-s-best-alarm-clock--6#/ "Google's Homepage")
