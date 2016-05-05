@@ -15,3 +15,4 @@
 * [Mr. Coffee Maker](http://www.walmart.com/ip/Mr.-Coffee-12-Cup-Switch-Coffee-Maker-Black/9604635)
 * [Sharp Alarm Clock ](http://www.ebay.com/itm/like/151998566654?lpid=82&chn=ps&ul_noapp=true)
 * [Remote control wall socket ](http://www.amazon.com/Etekcity-Wireless-Electrical-Household-Appliances/dp/B00DQ2KGNK?ie=UTF8&psc=1&redirect=true&ref_=od_aui_detailpages00)
+* [Female to male wires](http://www.amazon.com/Phantom-YoYo-dupont-cable-female/dp/B00A6SOGC4/ref=sr_1_2?ie=UTF8&qid=1462469834&sr=8-2&keywords=female+to+male+wires)
