@@ -4,8 +4,8 @@
 3. 1 Transistor
 4. 4 Resistors 
 5. 100lb Pressure sensor 
-6. Sharp Digital Alarm Clock 
-7. Mr. Coffee Maker 
+6. Sharp Digital Alarm Clock  
+7. Mr. Coffee Maker ~$17
 8. Remote control Wall Socket ~$15.00
 9. Female to male wires 
 10. Transmitter/Tranceiver 
