@@ -1,1 +1,1 @@
-(http://scene7.targetimg1.com/is/image/Target/15847566?wid=200&hei=250) Smart Morning Buddy!!
+![](http://scene7.targetimg1.com/is/image/Target/15847566?wid=200&hei=250) Smart Morning Buddy!!
