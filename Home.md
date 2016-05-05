@@ -1,1 +1,1 @@
-![](http://scene7.targetimg1.com/is/image/Target/15847566?wid=100&hei=150) #H1 Smart Morning Buddy!!
+#H1 Smart Morning Buddy!!
