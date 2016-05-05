@@ -11,7 +11,7 @@
 10. Transmitter/Tranceiver 
 
 ### Links that we used to order our items (Note: Arduino,Wires,Transistors not included) 
-* [Pressure Sensor](https://www.sparkfun.com/products/8685 "Pressure Sensor")
+* [Pressure Sensor](https://www.sparkfun.com/products/8685)
 * [Mr. Coffee Maker](http://www.walmart.com/ip/Mr.-Coffee-12-Cup-Switch-Coffee-Maker-Black/9604635)
 * [Sharp Alarm Clock ](http://www.ebay.com/itm/like/151998566654?lpid=82&chn=ps&ul_noapp=true)
 * [Remote control wall socket ](http://www.amazon.com/Etekcity-Wireless-Electrical-Household-Appliances/dp/B00DQ2KGNK?ie=UTF8&psc=1&redirect=true&ref_=od_aui_detailpages00)
