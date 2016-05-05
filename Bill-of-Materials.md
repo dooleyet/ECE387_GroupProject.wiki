@@ -3,11 +3,11 @@
 2. Wires 
 3. 1 Transistor
 4. 4 Resistors 
-5. 100lb Pressure sensor 
+5. 100lb Pressure sensor ~$20
 6. Sharp Digital Alarm Clock  ~$9
 7. Mr. Coffee Maker ~$17
 8. Remote control Wall Socket ~$15.00
-9. Female to male wires 
+9. Female to male wires ~$.40
 10. Transmitter/Tranceiver 
 
 ### Links that we used to order our items (Note: Arduino,Wires,Transistors not included) 
