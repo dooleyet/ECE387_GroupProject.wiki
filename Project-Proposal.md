@@ -11,4 +11,4 @@ The inspiration behind this idea came because all of our group members agreed th
 he Smart Morning Buddy will be a successful product because of the current demonstrated demand in the market and the unique added features of our system. 
 
 ###Links for further information about Ruggie 
-[Ruggie]https://www.indiegogo.com/projects/ruggie-the-world-s-best-alarm-clock--6#/)
+https://www.indiegogo.com/projects/ruggie-the-world-s-best-alarm-clock--6#/
