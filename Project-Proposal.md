@@ -12,5 +12,5 @@ The Smart Morning Buddy will be a successful product because of the current demo
 
 ###Links for further information about Ruggie 
 
-[Ruggie](https://www.indiegogo.com/projects/ruggie-the-world-s-best-alarm-clock--6#/ "Ruggie")
+[Ruggie](https://www.indiegogo.com/projects/ruggie-the-world-s-best-alarm-clock--6#/ "Ruggie")</br>
 [Further Ruggie Ordering Details](http://theupscout.com/tech/ruggie-alarm-clock-rug-mat-kickstarter/ "Ruggie Order")
