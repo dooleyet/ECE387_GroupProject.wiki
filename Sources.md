@@ -2,4 +2,4 @@
 
 ###Coffee Maker 
 
-###Remote control socket 
+###Remote Control Socket 
