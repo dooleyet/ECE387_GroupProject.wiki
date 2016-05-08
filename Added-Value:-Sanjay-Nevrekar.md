@@ -15,4 +15,4 @@ After we got the circuit working, I used Fritzing to draw the schematic for the 
 Once the transceiver could successfully take a signal and turn on the coffee maker, I used Fritzing to draw the schematic and circuit diagram.
 
 * **Contributing to the Final Report**    
-I wrote the Issues and Limitations section and provided general edits for clarity.
+I wrote the Issues and Limitations section.
