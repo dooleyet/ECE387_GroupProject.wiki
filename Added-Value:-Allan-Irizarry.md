@@ -13,4 +13,4 @@
 * **Updated the Sources Page**    
    After discussing with the group, I found the product descriptions and specifications of each product item we used for the system and linked them in our "Sources Page". 
 * **Updated the Final Report**    
-   I updated the information used for the final report.
+   I updated the "How to operate" section of the Final Report.
