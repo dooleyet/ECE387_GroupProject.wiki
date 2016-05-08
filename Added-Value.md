@@ -1,7 +1,7 @@
 ###Eric Dooley 
 ######My responsibilities for our project included the following 
 * Draft the initial proposal for our project
-..*This is a test
+....*This is a test
 * Work collectively with Sanjay and Drew to develop code for the alarm clock part of our project
 >this is a test
 * Write up the Welcome section of our Wiki home page
