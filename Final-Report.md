@@ -1,6 +1,6 @@
 ###How to operate System
 
-#### - Set time for alarm clock
+* **Set time for Alarm Clock**
 
    After unboxing and plugging in both the coffee maker and the alarm clock, set the alarm on the clock. Once the alarm is set, turn the alarm on for the night. Make sure the floor mat remains close to the alarm clock, and make sure the coffee machine switch is on the "ON" position. Then fill the coffee machine with water, the coffee filter, and ground coffee. 
 
