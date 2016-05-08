@@ -8,8 +8,8 @@ Pictured below is the photo of the what the alarm clock part of our project look
 ###Alarm Schematic
 ![](http://i.imgur.com/vmj1w3h.png)
 
-###Remote Control Socket Picture
+###Transceiver Picture
 
-###Remote Control Socket Circuit
+###Transceiver Circuit
 
-###Remote Control Socket Schematic 
+###Transceiver Schematic 
