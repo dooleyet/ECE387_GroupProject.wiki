@@ -7,4 +7,8 @@ Pictured below is the photo of the what the alarm clock part of our project look
 
 ###Alarm Schematic
 
+###Remote Control Socket Picture
+
+###Remote Control Socket Circuit
+
 ###Remote Control Socket Schematic 
