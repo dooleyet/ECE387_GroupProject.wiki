@@ -1,5 +1,5 @@
 ###Bill of Materials & Relative cost 
-1. Arduino Uno Micro Controller ~$25
+1. 2 - Arduino Uno Micro Controller ~$25
 2. Wires 
 3. 1 Transistor
 4. 4 Resistors 
