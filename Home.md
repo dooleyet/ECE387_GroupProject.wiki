@@ -1,4 +1,6 @@
-#Smart Morning Buddy!!
+
+## What is Sunset Coffee?
+Alarm clock systems were created to awaken dormant sleepers at certain times. However, even with these systems, it doesn't guarantee that someone will remain awake after the system goes off. Even if someone has to leave their bed to turn off the alarm, depending on how tired they are, they would return to their bed and resume sleeping. People tend to turn off their alarm, and fall back to sleep. Coffee is usually the solution to help invigorate adults in the morning. Most coffee machines are programmable to produce coffee at specific times, yet if someone oversleeps their alarm, the coffee could potentially become cold. Sunset Coffee is a coffee machine giving people an incentive of waking up in the morning. In order to deactivate the alarm system, one must rise out of bed, and stand on a floor matt for a period of time. Afterwards, the alarm system is deactivated, and activates the associated coffee maker to produce coffee.
 
 Welcome our ECE 387 Group Project Wiki:
 
