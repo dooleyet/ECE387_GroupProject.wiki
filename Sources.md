@@ -6,7 +6,7 @@
 
 ######Remote Control Socket 
 
-[Etekcity ZAP 3F Product Description](https://www.embeddedrelated.com/showarticle/620.php)
+[Reverse Engineering a wall socket](https://www.embeddedrelated.com/showarticle/620.php)
 
 ######Pressure Sensor
 
