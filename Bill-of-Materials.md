@@ -7,10 +7,9 @@
 6. Sharp Digital Alarm Clock  ~$9
 7. Mr. Coffee Maker ~$17
 8. Remote control Wall Socket ~$15.00
-9. Female to male wires ~$0.40    
-10. Transmitter/Tranceiver ~$20
-
-       Total Cost: $132.68
+9. Female to male wires ~$0.40
+10. Transmitter/Transceiver ~$20    
+   Total Cost: $132.68
 
 ### Links that we used to order our items (Note: Arduino,Wires,Transistors, and Resistors not included) 
 * [Pressure Sensor](https://www.sparkfun.com/products/8685)
