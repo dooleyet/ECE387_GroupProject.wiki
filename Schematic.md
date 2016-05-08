@@ -3,8 +3,7 @@ Pictured below is the photo of the what the alarm clock part of our project look
 ![](http://i63.tinypic.com/qri3rd.jpg)
 
 ###Alarm Circuit Diagram
-![](http://imgur.com/TjpIMFo)
-
+![](http://i.imgur.com/TjpIMFo.jpg)
 ###Alarm Schematic
 
 ###Remote Control Socket Schematic 
