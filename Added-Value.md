@@ -1,7 +1,8 @@
 ###Eric Dooley 
 ######My responsibilities for our project included the following 
-1. Draft the initial proposal for our project
-..*This is a test.
+1. First ordered list item
+2. Another item
+⋅⋅* Unordered sub-list. 
 * Work collectively with Sanjay and Drew to develop code for the alarm clock part of our project
 >this is a test
 * Write up the Welcome section of our Wiki home page
