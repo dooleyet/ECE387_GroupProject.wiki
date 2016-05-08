@@ -12,6 +12,10 @@
 
    After completing the morning tasks, it's time to pour a cup of freshly made coffee, and enjoy. 
 
-###Issues and Limitations
+###Issues and Limitations    
+* **Pre-loading**
+One limitation of the Sunrise Coffee system is that there's no getting around the need to load the machine with water and coffee grounds. This step is already necessary so our product does not add work to the user, but the machine needs to be loaded the night before going to bed in order for it to be ready in the morning. This change could be a difficult adjustment to make at first, but would soon become routine after repeated regular use.    
+* **Usability outside system**  
+Our system streamlines your morning routine, but making an evening pot of coffee could become problematic. Similarly, the alarm cannot be turned off without properly activating the pressure sensor, which also turns on the coffee maker, so the alarm is not useful when coffee is not desired. Both of these issues can be ameliorated by unplugging the coffee maker from the RF socket and plugging it directly into the wall. This allows both devices to be used as normal.
 
 
