@@ -1,3 +1,4 @@
+![](http://i.imgur.com/FzbPGWj.png)
 
 Created by: Eric Dooley, Allan Irizarry, Sanjay Nevrekar and Drew Lubawy
 ## What is Sunset Coffee?
