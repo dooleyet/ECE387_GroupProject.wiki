@@ -6,7 +6,7 @@ My responsibilities for our project included the following
 * Make the circuit diagram for the alarm clock 
 * Describe the alarm clock picture located in the Schematic page
 * Make the floor mat and attach the pressure sensor to it
-
+* Design the bill of materials page for our Wiki
 ###Sanjay Nevrekar
 
 ###Drew Lubawy
