@@ -9,3 +9,8 @@
 ###Remote Control Socket 
 
 [Etekcity ZAP 3F Product Description](http://www.etekcity.com/product/100078.html)
+
+###Pressure Sensor
+
+[Pressure Sensor Datasheet](https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/FLX-A201-A.pdf)
+
