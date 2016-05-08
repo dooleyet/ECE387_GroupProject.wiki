@@ -2,6 +2,7 @@
 ######My responsibilities for our project include the following 
 ***
 * Drafted the initial proposal for our project
+..*. This is a test
 * Work collectively with Sanjay and Drew to develop code for the alarm clock part of our project
 * Write up the Welcome section of our Wiki home page
 * Make the circuit diagram for the alarm clock 
