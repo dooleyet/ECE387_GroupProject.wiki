@@ -6,7 +6,7 @@ Pictured below is the photo of the what the alarm clock part of our project look
 ![](http://i.imgur.com/zq9FAZU.png)
 
 ###Alarm Schematic
-![](http://i.imgur.com/ZKtPV4O.png)
+![](http://imgur.com/vmj1w3h)
 ###Remote Control Socket Picture
 
 ###Remote Control Socket Circuit
