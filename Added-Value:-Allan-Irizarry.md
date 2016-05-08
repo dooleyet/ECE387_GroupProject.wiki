@@ -7,6 +7,7 @@
 * **Created the logo for Sunset Coffee**    
    Using Microsoft Paint, I created the logo for Sunset Coffee. It can be found on the home page of this Wiki.
 * **Updated the Sources Page**    
+
    After discussing with the group, I found the product descriptions and specifications of each product item we used for the system and linked them in our "Sources Page". 
 * **Updated the Final Report**
    I updated the information used for the final report.
