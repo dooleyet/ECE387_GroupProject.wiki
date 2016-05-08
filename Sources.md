@@ -2,13 +2,13 @@
 
 [Sharp Alarm Clock Product Description](http://www.kmart.com/sharp-lcd-alarm-clock-with-ascending-alarm-volume/p-026V001015925002P)
 
-###Coffee Maker 
+###Coffee Maker Project Reference
 
-[Mr. Coffee Product Description](http://www.mrcoffee.com/coffee-makers/12-cup-coffee-maker/mr.-coffee-simple-brew-12-cup-switch-coffee-maker-white-cg12-rb/CG12-RB.html)
+[Mr. Coffee Product Description](http://www.instructables.com/id/The-Feel-Like-A-Queen-Coffee-Machine/?ALLSTEPS)
 
 ###Remote Control Socket 
 
-[Etekcity ZAP 3F Product Description](http://www.etekcity.com/product/100078.html)
+[Etekcity ZAP 3F Product Description](https://www.embeddedrelated.com/showarticle/620.php)
 
 ###Pressure Sensor
 
