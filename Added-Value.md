@@ -1,8 +1,12 @@
 ###Eric Dooley 
 My responsibilities for our project included the following 
 * Draft the initial proposal for our project
-* Work collectively with Sanjay to develop code for the alarm clock part of our project
-* 
+* Work collectively with Sanjay and Drew to develop code for the alarm clock part of our project
+* Write up the Welcome section of our Wiki home page
+* Make the circuit diagram for the alarm clock 
+* Describe the alarm clock picture located in the Schematic page
+* Make the floor mat and attach the pressure sensor to it
+
 ###Sanjay Nevrekar
 
 ###Drew Lubawy
