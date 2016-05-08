@@ -3,7 +3,7 @@ Pictured below is the photo of the what the alarm clock part of our project look
 ![](http://i.imgur.com/TjpIMFo.jpg)
 
 ###Alarm Circuit Diagram
-![](http://i.imgur.com/0rTZKBk.png)
+![](http://i.imgur.com/zq9FAZU.png)
 
 ###Alarm Schematic
 
