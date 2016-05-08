@@ -1,14 +1,16 @@
 ###Bill of Materials & Relative cost 
-1. 2 - Arduino Uno Micro Controller ~$25
-2. Wires 
-3. 1 Transistor
-4. 4 Resistors 
+1. 2 - Arduino Uno Micro Controllers ~$50
+2. Wires ~$0.10
+3. 1 IRF520NPbF MOSFET Transistor ~$1.08
+4. 1 333kΩ Resistors ~$0.10 
 5. 100lb Pressure sensor ~$20
 6. Sharp Digital Alarm Clock  ~$9
 7. Mr. Coffee Maker ~$17
 8. Remote control Wall Socket ~$15.00
-9. Female to male wires ~$.40
-10. Transmitter/Tranceiver 
+9. Female to male wires ~$0.40
+10. Transmitter/Tranceiver ~$20
+
+       Total Cost: $132.68
 
 ### Links that we used to order our items (Note: Arduino,Wires,Transistors, and Resistors not included) 
 * [Pressure Sensor](https://www.sparkfun.com/products/8685)
