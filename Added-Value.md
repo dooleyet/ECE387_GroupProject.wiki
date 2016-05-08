@@ -1,5 +1,5 @@
 ###Eric Dooley 
-My responsibilities for our project included the following 
+######My responsibilities for our project included the following 
 * Draft the initial proposal for our project
 * Work collectively with Sanjay and Drew to develop code for the alarm clock part of our project
 * Write up the Welcome section of our Wiki home page
