@@ -16,7 +16,4 @@
 * **Design the bill of materials page for our Wiki**    
      I also wrote up the bill of materials page with related costs for each part of our project. Also listed in the bottom of the page, I have attached links to the exact supplies which can be bought online. This page should be used to generate an idea of what types of supplies are included in our project as well as the relative cost one should expect for each part. 
 
-###Sanjay Nevrekar
-
-###Drew Lubawy
 
