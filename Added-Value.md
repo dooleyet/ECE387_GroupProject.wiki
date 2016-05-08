@@ -10,11 +10,11 @@
 * Make the circuit diagram for the alarm clock    
      After developing the alarm clock, I used the application Fritzing to design a circuit diagram and put it into the "Schematic" page of our wiki. 
 * Describe the alarm clock picture located in the Schematic page    
-     Test
+     I also decided to add in a picture of the alarm clock to give our users an additional image to reference. 
 * Make the floor mat and attach the pressure sensor to it    
-     Test
+     The floor mat is used to act as a surface that our users have to step on (thus activating the pressure sensor) in order to shut off the alarm system. The mat is constructed of soft felt bought from Walmart and a cardboard square cut out which the pressure sensor is tapped to. I decided to make the mat just big enough in order to cut down on the space a user can stand. The pressure was attached to where a user would put his or her left heel. This location was determined because the heel provides a flat wide surface where pressure would be applied to the sensor. 
 * Design the bill of materials page for our Wiki    
-     Test
+     I also wrote up the bill of materials page with related costs for each part of our project. Also listed in the bottom of the page, I have attached links to the exact supplies which can be bought online. This page should be used to generate an idea of what types of supplies are included in our project as well as the relative cost one should expect for each part. 
 
 ###Sanjay Nevrekar
 
