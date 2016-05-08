@@ -1,10 +1,8 @@
-###Alarm Clock 
-
-[Sharp Alarm Clock Product Description](http://www.kmart.com/sharp-lcd-alarm-clock-with-ascending-alarm-volume/p-026V001015925002P)
-
+###Project and Code References
+***
 ###Coffee Maker Project Reference
 
-[Mr. Coffee Product Description](http://www.instructables.com/id/The-Feel-Like-A-Queen-Coffee-Machine/?ALLSTEPS)
+[Mr. Coffee Project](http://www.instructables.com/id/The-Feel-Like-A-Queen-Coffee-Machine/?ALLSTEPS)
 
 ###Remote Control Socket 
 
