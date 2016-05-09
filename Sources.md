@@ -2,7 +2,7 @@
 ***
 ######Coffee Maker Project Reference
 
-[Mr. Coffee Project](http://www.instructables.com/id/The-Feel-Like-A-Queen-Coffee-Machine/?ALLSTEPS)
+[Mr. Coffee Instructables Project](http://www.instructables.com/id/The-Feel-Like-A-Queen-Coffee-Machine/?ALLSTEPS)
 
 ######Remote Control Socket 
 
