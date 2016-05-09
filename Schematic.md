@@ -10,6 +10,8 @@ Pictured below is the photo of the what the alarm clock part of our project look
 
 ###Transceiver Picture
 
-###Transceiver Circuit
+###Transceiver Circuit  
+![](http://i.imgur.com/gncPMjM.png)
 
-###Transceiver Schematic 
+###Transceiver Schematic  
+![](http://i.imgur.com/aW2vSIr.png)
