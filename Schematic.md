@@ -8,8 +8,6 @@ Pictured below is the photo of the what the alarm clock part of our project look
 ###Alarm Schematic
 ![](http://i.imgur.com/vmj1w3h.png)
 
-###Transceiver Picture
-
 ###Transceiver Circuit  
 ![](http://i.imgur.com/gncPMjM.png)
 
