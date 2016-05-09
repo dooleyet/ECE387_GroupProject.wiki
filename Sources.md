@@ -12,10 +12,12 @@
 
 [Pressure Sensor Datasheet](https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/FLX-A201-A.pdf)
 
-######Logic Lleve Converter Datasheet
+######Logic Level Converter Datasheet
 
+[Datasheet](http://cdn.sparkfun.com/datasheets/BreakoutBoards/BSS138.pdf)
 
+######Transceiver RFM221- Datasheet 
 
-######Transciever RFM221- Datasheet 
+[Datasheet](https://www.sparkfun.com/datasheets/Wireless/General/RFM22.PDF)
 
 
