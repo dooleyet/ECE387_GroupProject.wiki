@@ -1,4 +1,4 @@
-##Project and Code References
+###Project and Code References
 ***
 ######Coffee Maker Project Reference
 
@@ -13,6 +13,9 @@
 [Pressure Sensor Datasheet](https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/FLX-A201-A.pdf)
 
 ######Logic Level Converter Datasheet
+
+***
+##Datasheet References
 
 [Datasheet](http://cdn.sparkfun.com/datasheets/BreakoutBoards/BSS138.pdf)
 
