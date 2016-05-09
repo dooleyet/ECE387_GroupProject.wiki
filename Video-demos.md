@@ -1,1 +1,3 @@
-###Insert youtube videos here 
+###Sunrise Coffee Setup up Video
+
+###Sunrise Coffee Live Demo
